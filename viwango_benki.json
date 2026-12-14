@@ -1,0 +1,19 @@
+{
+  "imesasishwa": "2026-12-14",
+  "chanzo": "Viwango kutoka tovuti za benki na BoT",
+  "benki": [
+    {
+      "jina": "Bank of Tanzania",
+      "sarafu": [
+        { "sarafu": "USD", "nunua": 2600.00, "uza": 2630.00 },
+        { "sarafu": "EUR", "nunua": 2900.00, "uza": 2940.00 }
+      ]
+    },
+    {
+      "jina": "CRDB Bank",
+      "sarafu": [
+        { "sarafu": "USD", "nunua": 2595.00, "uza": 2635.00 }
+      ]
+    }
+  ]
+}
