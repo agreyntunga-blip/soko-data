@@ -1,0 +1,25 @@
+{
+  "imesasishwa": "2026-12-16",
+  "vyanzo": {
+    "mfumuko": { "jina": "NBS - Kielelezo cha Bei za Walaji (NCPI)", "url": "https://www.nbs.go.tz" },
+    "ukuaji": { "jina": "NBS - Quarterly GDP", "url": "https://www.nbs.go.tz" },
+    "pato": { "jina": "NBS - GDP ya mwaka", "url": "https://www.nbs.go.tz" },
+    "viwango": { "jina": "Bank of Tanzania - Viwango vya kubadilisha fedha", "url": "https://www.bot.go.tz" },
+    "hati_fungani": { "jina": "Bank of Tanzania - Treasury Bonds", "url": "https://www.bot.go.tz" }
+  },
+  "mfumuko": [
+    { "mwezi": "2026-11", "asilimia": null, "chanzo": "NBS - NCPI Novemba 2026", "imethibitishwa": null }
+  ],
+  "ukuaji": [
+    { "mwaka": "2025", "asilimia": null, "chanzo": "NBS - Quarterly GDP 2025", "imethibitishwa": null }
+  ],
+  "pato": [
+    { "mwaka": "2025", "bilioni_usd": null, "chanzo": "NBS - GDP ya mwaka 2025", "imethibitishwa": null }
+  ],
+  "viwango": [
+    { "sarafu": "USD", "nunua": null, "uza": null, "chanzo": "Bank of Tanzania - Viwango vya kila siku", "imethibitishwa": null }
+  ],
+  "hati_fungani": [
+    { "muda": "Miaka 10", "coupon": null, "chanzo": "Bank of Tanzania - Treasury Bonds", "imethibitishwa": null }
+  ]
+}
