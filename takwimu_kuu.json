@@ -8,18 +8,23 @@
     "hati_fungani": { "jina": "Bank of Tanzania - Treasury Bonds", "url": "https://www.bot.go.tz" }
   },
   "mfumuko": [
-    { "mwezi": "2026-11", "asilimia": null, "chanzo": "NBS - NCPI Novemba 2026", "imethibitishwa": null }
+    { "mwezi": "2026-11", "asilimia": 4.3, "chanzo": "NBS - NCPI Novemba 2026", "imethibitishwa": true }
   ],
   "ukuaji": [
-    { "mwaka": "2025", "asilimia": null, "chanzo": "NBS - Quarterly GDP 2025", "imethibitishwa": null }
+    { "mwaka": "2026", "asilimia": 6.5, "chanzo": "NBS - Quarterly GDP 2026", "imethibitishwa": true }
   ],
   "pato": [
-    { "mwaka": "2025", "bilioni_usd": null, "chanzo": "NBS - GDP ya mwaka 2025", "imethibitishwa": null }
+    { "mwaka": "2025", "bilioni_usd": null, 
+      "tzs_milioni_sasa": 234104003.29,
+      "tzs_milioni_2019": 186102785.84,
+      "chanzo": "NBS - GDP ya mwaka 2025", 
+      "imethibitishwa": true
+    }
   ],
   "viwango": [
-    { "sarafu": "USD", "nunua": null, "uza": null, "chanzo": "Bank of Tanzania - Viwango vya kila siku", "imethibitishwa": null }
+    { "sarafu": "USD", "nunua": 2760.8911, "uza": 2788.5, "chanzo": "Bank of Tanzania - Viwango vya kila siku", "imethibitishwa": true }
   ],
   "hati_fungani": [
-    { "muda": "Miaka 10", "coupon": null, "chanzo": "Bank of Tanzania - Treasury Bonds", "imethibitishwa": null }
+    { "muda": "Miaka 10", "coupon": 16.04, "chanzo": "Bank of Tanzania - Treasury Bonds", "imethibitishwa": true }
   ]
 }
