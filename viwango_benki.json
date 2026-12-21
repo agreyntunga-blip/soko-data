@@ -1,18 +1,82 @@
 {
-  "imesasishwa": "2026-12-14",
-  "chanzo": "Viwango kutoka tovuti za benki na BoT",
+  "imesasishwa": "2026-12-21",
+  "chanzo": "Viwango kutoka tovuti za benki na BoT (bado havijathibitishwa)",
   "benki": [
     {
       "jina": "Bank of Tanzania",
+      "imethibitishwa": null,
       "sarafu": [
-        { "sarafu": "USD", "nunua": 2600.00, "uza": 2630.00 },
-        { "sarafu": "EUR", "nunua": 2900.00, "uza": 2940.00 }
+        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
       ]
     },
     {
       "jina": "CRDB Bank",
+      "imethibitishwa": null,
       "sarafu": [
-        { "sarafu": "USD", "nunua": 2595.00, "uza": 2635.00 }
+        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "NMB Bank",
+      "imethibitishwa": null,
+      "sarafu": [
+        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "Exim Bank",
+      "imethibitishwa": null,
+      "sarafu": [
+        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "Equity Bank",
+      "imethibitishwa": null,
+      "sarafu": [
+        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "Azania Bank",
+      "imethibitishwa": null,
+      "sarafu": [
+        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "NBC Bank",
+      "imethibitishwa": null,
+      "sarafu": [
+        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "Stanbic Bank",
+      "imethibitishwa": null,
+      "sarafu": [
+        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "I&M Bank",
+      "imethibitishwa": null,
+      "sarafu": [
+        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "Absa Bank Tanzania",
+      "imethibitishwa": null,
+      "sarafu": [
+        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "TCB Bank",
+      "imethibitishwa": null,
+      "sarafu": [
+        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
       ]
     }
   ]
