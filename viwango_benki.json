@@ -1,12 +1,12 @@
 {
-  "imesasishwa": "2026-12-21",
-  "chanzo": "Viwango kutoka tovuti za benki na BoT (bado havijathibitishwa)",
+  "imesasishwa": "2026-12-22",
+  "chanzo": "Viwango kutoka tovuti za benki na BoT",
   "benki": [
     {
       "jina": "Bank of Tanzania",
-      "imethibitishwa": null,
+      "imethibitishwa": true,
       "sarafu": [
-        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+        { "sarafu": "USD", "2760.8911": true, "2788.5": true }, { "sarafu": "EUR", "2955.2578": true, "2984.8104": true }, { "sarafu": "GBP", "3530.0753": true, "3565.3761": true }, { "sarafu": "KES", "21.1644": true, "21.376": true }, { "sarafu": "UGX", "0.6372": true, "0.6436": true }, { "sarafu": "RWF", "1.8594": true, "1.874": true }, { "sarafu": "ZAR", "155.6738": true, "157.8306": true }, { "sarafu": "CNY", "411.7967": true, "415.9147": true }, { "sarafu": "JPY", "17.0752": true, "17.246": true }, { "sarafu": "INR", "29.8862": true, "30.1851": true }, { "sarafu": "AED", "751.6924": true, "759.2093": true }, { "sarafu": "CHF", "3184.7861": true, "3216.634": true }, { "sarafu": "CAD", "1914.3608": true, "1933.5044": true }, { "sarafu": "AUD", "1789.6096": true, "1807.5057": true }, { "sarafu": "SAR", "735.9825": true, "743.3423": true }, { "sarafu": "SGD", "2120.9888": true, "2142.1987": true }, { "sarafu": "HKD", "352.5547": true, "356.0802": true }, { "sarafu": "SEK", "262.6418": true, "265.2683": true }, { "sarafu": "ZMW", "123.5298": true, "124.7651": true }, { "sarafu": "MZN", "42.5932": true, "43.0191": true }
       ]
     },
     {
