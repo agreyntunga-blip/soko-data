@@ -1,0 +1,32 @@
+{
+  "imesasishwa": "2026-12-25",
+  "chanzo": "TRA: Taxes and Duties at a Glance 2025/2026; GN 158D (2026)",
+  "vat": {
+    "bara": 18,
+    "zanzibar": 15,
+    "imethibitishwa": true
+  },
+  "railway_development_levy": {
+    "asilimia": 2,
+    "msingi": "CIF",
+    "imethibitishwa": true
+  },
+  "ada_ya_usindikaji": {
+    "asilimia": 1,
+    "msingi": "FOB",
+    "tarehe_ya_kuanza": "2026-07-01",
+    "maelezo": "Bidhaa kavu kutoka nje ya EAC. Haitumiki kwa bidhaa zilizosamehewa.",
+    "imethibitishwa": true
+  },
+  "ushuru_wa_cet": {
+    "mikanda": [0, 10, 25, 35],
+    "msingi": "CIF",
+    "imethibitishwa": false,
+    "maelezo": "Msingi wa ushuru haujathibitishwa kwenye hati ya TRA. Thibitisha kabla ya kuchapisha."
+  },
+  "import_declaration_fee": {
+    "asilimia": null,
+    "imethibitishwa": false,
+    "maelezo": "Bado haijathibitishwa. Usiweke thamani hadi ithibitishwe."
+  }
+}
