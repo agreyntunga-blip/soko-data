@@ -1,82 +1,137 @@
 {
-  "imesasishwa": "2026-12-22",
-  "chanzo": "Viwango kutoka tovuti za benki na BoT",
+  "imesasishwa": "2026-12-30",
+  "chanzo": "Viwango vya benki vilivyothibitishwa kwa mkono kutoka tovuti rasmi za benki",
   "benki": [
     {
-      "jina": "Bank of Tanzania",
-      "imethibitishwa": true,
-      "sarafu": [
-        { "sarafu": "USD", "nunua": 2760.8911, "uza": 2788.5 }, { "sarafu": "EUR", "nunua": 2955.2578, "uza": 2984.8104 }, { "sarafu": "GBP", "nunua": 3530.0753, "uza": 3565.3761 }, { "sarafu": "KES", "nunua": 21.1644, "uza": 21.376 }, { "sarafu": "UGX", "nunua": 0.6372, "uza": 0.6436 }, { "sarafu": "RWF", "nunua": 1.8594, "uza": 1.874 }, { "sarafu": "ZAR", "nunua": 155.6738, "uza": 157.8306 }, { "sarafu": "CNY", "nunua": 411.7967, "uza": 415.9147 }, { "sarafu": "JPY", "nunua": 17.0752, "uza": 17.246 }, { "sarafu": "INR", "nunua": 29.8862, "uza": 30.1851 }, { "sarafu": "AED", "nunua": 751.6924, "uza": 759.2093 }, { "sarafu": "CHF", "nunua": 3184.7861, "uza": 3216.634 }, { "sarafu": "CAD", "nunua": 1914.3608, "uza": 1933.5044 }, { "sarafu": "AUD", "nunua": 1789.6096, "uza": 1807.5057 }, { "sarafu": "SAR", "nunua": 735.9825, "uza": 743.3423 }, { "sarafu": "SGD", "nunua": 2120.9888, "uza": 2142.1987 }, { "sarafu": "HKD", "nunua": 352.5547, "uza": 356.0802 }, { "sarafu": "SEK", "nunua": 262.6418, "uza": 265.2683 }, { "sarafu": "ZMW", "nunua": 123.5298, "uza": 124.7651 }, { "sarafu": "MZN", "nunua": 42.5932, "uza": 43.0191 }
-      ]
-    },
-    {
       "jina": "CRDB Bank",
-      "imethibitishwa": true,
-      "sarafu": [
-        { "sarafu": "USD", "nunua": 2730, "uza": 2810 }, { "sarafu": "EUR", "nunua": 2762.61, "uza": 3062.61 }, { "sarafu": "GBP", "nunua": 3327.64, "uza": 3627.64 }, { "sarafu": "KES", "nunua": 17.37, "uza": 24.37 }, { "sarafu": "UGX", "nunua": 0.605, "uza": 0.655 }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": 143.46, "uza": 163.46 }, { "sarafu": "CNY", "nunua": 383.36, "uza": 428.36 }, { "sarafu": "JPY", "nunua": 14.34, "uza": 19.34 }, { "sarafu": "INR", "nunua": 26.96, "uza": 31.96 }, { "sarafu": "AED", "nunua": 700.81, "uza": 780.81 }, { "sarafu": "CHF", "nunua": 3114.01, "uza": 3164.01 }, { "sarafu": "CAD", "nunua": 1850.64, "uza": 1880.64 }, { "sarafu": "AUD", "nunua": 1747.97, "uza": 1777.97 }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": 116.88, "uza": 126.88 }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      "chanzo": "Tovuti rasmi ya CRDB Bank",
+      "tarehe": null,
+      "imethibitishwa": false,
+      "viwango": [
+        { "sarafu": "USD", "nunua": null, "uza": null },
+        { "sarafu": "EUR", "nunua": null, "uza": null },
+        { "sarafu": "GBP", "nunua": null, "uza": null },
+        { "sarafu": "KES", "nunua": null, "uza": null }
       ]
     },
     {
       "jina": "NMB Bank",
-      "imethibitishwa": true,
-      "sarafu": [
-        { "sarafu": "USD", "nunua": 2745, "uza": 2825 }, { "sarafu": "EUR", "nunua": 2824, "uza": 3126 }, { "sarafu": "GBP", "nunua": 3368, "uza": 3726 }, { "sarafu": "KES", "nunua": 18.9, "uza": 24.4 }, { "sarafu": "UGX", "nunua": 0.5741, "uza": 0.8393 }, { "sarafu": "RWF", "nunua": 1.6788, "uza": 2.4960 }, { "sarafu": "ZAR", "nunua": 155, "uza": 175 }, { "sarafu": "CNY", "nunua": 408, "uza": 433 }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
-      ]
-    },
-    {
-      "jina": "Exim Bank",
-      "imethibitishwa": true,
-      "sarafu": [
-        { "sarafu": "USD", "nunua": 2745.00, "uza": 2825.00 }, { "sarafu": "EUR", "nunua": 2857.00, "uza": 3138.00 }, { "sarafu": "GBP", "nunua": 3405.00, "uza": 3704.00 }, { "sarafu": "KES", "nunua": 20.31, "uza": 25.43 }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": 2.27, "uza": 2.39 }, { "sarafu": "ZAR", "nunua": 148.65, "uza": 168.07 }, { "sarafu": "CNY", "nunua": 419.12, "uza": 434.12 }, { "sarafu": "JPY", "nunua": 16.83, "uza": 20.59 }, { "sarafu": "INR", "nunua": 30.71, "uza": 31.80 }, { "sarafu": "AED", "nunua": 732.56, "uza": 802.56 }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      "chanzo": "Tovuti rasmi ya NMB Bank",
+      "tarehe": null,
+      "imethibitishwa": false,
+      "viwango": [
+        { "sarafu": "USD", "nunua": null, "uza": null },
+        { "sarafu": "EUR", "nunua": null, "uza": null },
+        { "sarafu": "GBP", "nunua": null, "uza": null },
+        { "sarafu": "KES", "nunua": null, "uza": null }
       ]
     },
     {
       "jina": "Equity Bank",
-      "imethibitishwa": true,
-      "sarafu": [
-        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      "chanzo": "Tovuti rasmi ya Equity Bank",
+      "tarehe": null,
+      "imethibitishwa": false,
+      "viwango": [
+        { "sarafu": "USD", "nunua": null, "uza": null },
+        { "sarafu": "EUR", "nunua": null, "uza": null },
+        { "sarafu": "GBP", "nunua": null, "uza": null },
+        { "sarafu": "KES", "nunua": null, "uza": null }
       ]
     },
     {
       "jina": "Azania Bank",
-      "imethibitishwa": null,
-      "sarafu": [
-        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
-      ]
-    },
-    {
-      "jina": "NBC Bank",
-      "imethibitishwa": null,
-      "sarafu": [
-        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
-      ]
-    },
-    {
-      "jina": "Stanbic Bank",
-      "imethibitishwa": null,
-      "sarafu": [
-        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
-      ]
-    },
-    {
-      "jina": "I&M Bank",
-      "imethibitishwa": null,
-      "sarafu": [
-        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
-      ]
-    },
-    {
-      "jina": "Absa Bank Tanzania",
-      "imethibitishwa": null,
-      "sarafu": [
-        { "sarafu": "USD", "nunua": null, "uza": null }, { "sarafu": "EUR", "nunua": null, "uza": null }, { "sarafu": "GBP", "nunua": null, "uza": null }, { "sarafu": "KES", "nunua": null, "uza": null }, { "sarafu": "UGX", "nunua": null, "uza": null }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": null, "uza": null }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      "chanzo": "Tovuti rasmi ya Azania Bank",
+      "tarehe": null,
+      "imethibitishwa": false,
+      "viwango": [
+        { "sarafu": "USD", "nunua": null, "uza": null },
+        { "sarafu": "EUR", "nunua": null, "uza": null },
+        { "sarafu": "GBP", "nunua": null, "uza": null },
+        { "sarafu": "KES", "nunua": null, "uza": null }
       ]
     },
     {
       "jina": "TCB Bank",
-      "imethibitishwa": true,
-      "sarafu": [
-        { "sarafu": "USD", "nunua": 2735, "uza": 2820 }, { "sarafu": "EUR", "nunua": 2788, "uza": 3058 }, { "sarafu": "GBP", "nunua": 3296, "uza": 3641 }, { "sarafu": "KES", "nunua": 16, "uza": 26 }, { "sarafu": "UGX", "nunua": 0.55, "uza": 0.67 }, { "sarafu": "RWF", "nunua": null, "uza": null }, { "sarafu": "ZAR", "nunua": 144, "uza": 167 }, { "sarafu": "CNY", "nunua": null, "uza": null }, { "sarafu": "JPY", "nunua": null, "uza": null }, { "sarafu": "INR", "nunua": null, "uza": null }, { "sarafu": "AED", "nunua": null, "uza": null }, { "sarafu": "CHF", "nunua": null, "uza": null }, { "sarafu": "CAD", "nunua": null, "uza": null }, { "sarafu": "AUD", "nunua": null, "uza": null }, { "sarafu": "SAR", "nunua": null, "uza": null }, { "sarafu": "SGD", "nunua": null, "uza": null }, { "sarafu": "HKD", "nunua": null, "uza": null }, { "sarafu": "SEK", "nunua": null, "uza": null }, { "sarafu": "ZMW", "nunua": null, "uza": null }, { "sarafu": "MZN", "nunua": null, "uza": null }
+      "chanzo": "Tovuti rasmi ya TCB Bank",
+      "tarehe": null,
+      "imethibitishwa": false,
+      "viwango": [
+        { "sarafu": "USD", "nunua": null, "uza": null },
+        { "sarafu": "EUR", "nunua": null, "uza": null },
+        { "sarafu": "GBP", "nunua": null, "uza": null },
+        { "sarafu": "KES", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "I&M Bank",
+      "chanzo": "Tovuti rasmi ya I&M Bank",
+      "tarehe": null,
+      "imethibitishwa": false,
+      "viwango": [
+        { "sarafu": "USD", "nunua": null, "uza": null },
+        { "sarafu": "EUR", "nunua": null, "uza": null },
+        { "sarafu": "GBP", "nunua": null, "uza": null },
+        { "sarafu": "KES", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "Stanbic Bank",
+      "chanzo": "Tovuti rasmi ya Stanbic Bank",
+      "tarehe": null,
+      "imethibitishwa": false,
+      "viwango": [
+        { "sarafu": "USD", "nunua": null, "uza": null },
+        { "sarafu": "EUR", "nunua": null, "uza": null },
+        { "sarafu": "GBP", "nunua": null, "uza": null },
+        { "sarafu": "KES", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "Absa Bank",
+      "chanzo": "Tovuti rasmi ya Absa Bank",
+      "tarehe": null,
+      "imethibitishwa": false,
+      "viwango": [
+        { "sarafu": "USD", "nunua": null, "uza": null },
+        { "sarafu": "EUR", "nunua": null, "uza": null },
+        { "sarafu": "GBP", "nunua": null, "uza": null },
+        { "sarafu": "KES", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "NBC Bank",
+      "chanzo": "Tovuti rasmi ya NBC Bank",
+      "tarehe": null,
+      "imethibitishwa": false,
+      "viwango": [
+        { "sarafu": "USD", "nunua": null, "uza": null },
+        { "sarafu": "EUR", "nunua": null, "uza": null },
+        { "sarafu": "GBP", "nunua": null, "uza": null },
+        { "sarafu": "KES", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "Exim Bank",
+      "chanzo": "Tovuti rasmi ya Exim Bank",
+      "tarehe": null,
+      "imethibitishwa": false,
+      "viwango": [
+        { "sarafu": "USD", "nunua": null, "uza": null },
+        { "sarafu": "EUR", "nunua": null, "uza": null },
+        { "sarafu": "GBP", "nunua": null, "uza": null },
+        { "sarafu": "KES", "nunua": null, "uza": null }
+      ]
+    },
+    {
+      "jina": "Benki Kuu (BoT)",
+      "chanzo": "Tovuti rasmi ya Benki Kuu ya Tanzania (BoT). Hiki ni kiwango cha kati, si cha benki ya biashara.",
+      "tarehe": null,
+      "imethibitishwa": false,
+      "viwango": [
+        { "sarafu": "USD", "nunua": null, "uza": null },
+        { "sarafu": "EUR", "nunua": null, "uza": null },
+        { "sarafu": "GBP", "nunua": null, "uza": null },
+        { "sarafu": "KES", "nunua": null, "uza": null }
       ]
     }
   ]
