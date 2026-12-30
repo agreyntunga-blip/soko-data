@@ -1,0 +1,30 @@
+on:
+  schedule:
+    - cron: "0 3 * * *"   # kila siku saa 3 asubuhi UTC
+  workflow_dispatch:       # kuiendesha kwa mkono
+
+permissions:
+  contents: write
+
+jobs:
+  sasisha:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Vuta msimbo
+        uses: actions/checkout@v4
+
+      - name: Weka Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Vuta data
+        run: python scripts/sasisha_afrika.py
+
+      - name: Hifadhi mabadiliko
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add afrika_*.json
+          git diff --cached --quiet || git commit -m "Sasisha data ya Afrika"
+          git push
