@@ -1,6 +1,7 @@
 {
   "imesasishwa": "2026-12-31",
-  "chanzo": "Viwango vya benki vilivyothibitishwa kwa mkono kutoka tovuti rasmi za benki",
+  "chanzo_sw": "Viwango vya benki havijathibitishwa bado. Thibitisha na benki kabla ya kuamua.",
+  "chanzo_en": "Bank rates are not verified yet. Confirm with the bank before deciding.",
   "benki": [
     {
       "jina": "CRDB Bank",
