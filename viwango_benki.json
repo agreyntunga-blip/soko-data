@@ -1,35 +1,35 @@
 {
-  "imesasishwa": "2026-12-30",
+  "imesasishwa": "2026-12-31",
   "chanzo": "Viwango vya benki vilivyothibitishwa kwa mkono kutoka tovuti rasmi za benki",
   "benki": [
     {
       "jina": "CRDB Bank",
       "chanzo": "Tovuti rasmi ya CRDB Bank",
-      "tarehe": null,
+      "tarehe": true,
       "imethibitishwa": false,
       "viwango": [
-        { "sarafu": "USD", "nunua": null, "uza": null },
-        { "sarafu": "EUR", "nunua": null, "uza": null },
-        { "sarafu": "GBP", "nunua": null, "uza": null },
-        { "sarafu": "KES", "nunua": null, "uza": null }
+        { "sarafu": "USD", "nunua": 2770, "uza": 2850 },
+        { "sarafu": "EUR", "nunua": 2773.97, "uza": 3073.97 },
+        { "sarafu": "GBP", "nunua": 3355.24, "uza": 3655.24 },
+        { "sarafu": "KES", "nunua": 17.7, "uza": 24.7 }
       ]
     },
     {
       "jina": "NMB Bank",
       "chanzo": "Tovuti rasmi ya NMB Bank",
-      "tarehe": null,
+      "tarehe": true,
       "imethibitishwa": false,
       "viwango": [
-        { "sarafu": "USD", "nunua": null, "uza": null },
-        { "sarafu": "EUR", "nunua": null, "uza": null },
-        { "sarafu": "GBP", "nunua": null, "uza": null },
-        { "sarafu": "KES", "nunua": null, "uza": null }
+        { "sarafu": "USD", "nunua": 2755, "uza": 2835 },
+        { "sarafu": "EUR", "nunua": 2826, "uza": 3129 },
+        { "sarafu": "GBP", "nunua": 3370, "uza": 3728 },
+        { "sarafu": "KES", "nunua": 18.9, "uza": 24.5 }
       ]
     },
     {
       "jina": "Equity Bank",
       "chanzo": "Tovuti rasmi ya Equity Bank",
-      "tarehe": null,
+      "tarehe": true,
       "imethibitishwa": false,
       "viwango": [
         { "sarafu": "USD", "nunua": null, "uza": null },
@@ -41,24 +41,24 @@
     {
       "jina": "Azania Bank",
       "chanzo": "Tovuti rasmi ya Azania Bank",
-      "tarehe": null,
+      "tarehe": true,
       "imethibitishwa": false,
       "viwango": [
-        { "sarafu": "USD", "nunua": null, "uza": null },
-        { "sarafu": "EUR", "nunua": null, "uza": null },
-        { "sarafu": "GBP", "nunua": null, "uza": null },
-        { "sarafu": "KES", "nunua": null, "uza": null }
+        { "sarafu": "USD", "nunua": 2670.00, "uza": 2750.00 },
+        { "sarafu": "EUR", "nunua": 2754.00, "uza": 3104.00 },
+        { "sarafu": "GBP", "nunua": 3304.00, "uza": 3624.00 },
+        { "sarafu": "KES", "nunua": 18.00, "uza": 25.00 }
       ]
     },
     {
       "jina": "TCB Bank",
       "chanzo": "Tovuti rasmi ya TCB Bank",
-      "tarehe": null,
+      "tarehe": true,
       "imethibitishwa": false,
       "viwango": [
-        { "sarafu": "USD", "nunua": null, "uza": null },
-        { "sarafu": "EUR", "nunua": null, "uza": null },
-        { "sarafu": "GBP", "nunua": null, "uza": null },
+        { "sarafu": "USD", "nunua": 2755.00, "uza": 2835.00 },
+        { "sarafu": "EUR", "nunua": 2806.00, "uza": 3076.00 },
+        { "sarafu": "GBP", "nunua": 3323.00, "uza": 3668.00 },
         { "sarafu": "KES", "nunua": null, "uza": null }
       ]
     },
@@ -113,25 +113,25 @@
     {
       "jina": "Exim Bank",
       "chanzo": "Tovuti rasmi ya Exim Bank",
-      "tarehe": null,
+      "tarehe": true,
       "imethibitishwa": false,
       "viwango": [
-        { "sarafu": "USD", "nunua": null, "uza": null },
-        { "sarafu": "EUR", "nunua": null, "uza": null },
-        { "sarafu": "GBP", "nunua": null, "uza": null },
-        { "sarafu": "KES", "nunua": null, "uza": null }
+        { "sarafu": "USD", "nunua": 2770.00, "uza": 2850.00 },
+        { "sarafu": "EUR", "nunua": 2856.00, "uza": 3137.00 },
+        { "sarafu": "GBP", "nunua": 3418.00, "uza": 3716.00 },
+        { "sarafu": "KES", "nunua": 20.54, "uza": 25.74 }
       ]
     },
     {
       "jina": "Benki Kuu (BoT)",
       "chanzo": "Tovuti rasmi ya Benki Kuu ya Tanzania (BoT). Hiki ni kiwango cha kati, si cha benki ya biashara.",
-      "tarehe": null,
+      "tarehe": true,
       "imethibitishwa": false,
       "viwango": [
-        { "sarafu": "USD", "nunua": null, "uza": null },
-        { "sarafu": "EUR", "nunua": null, "uza": null },
-        { "sarafu": "GBP", "nunua": null, "uza": null },
-        { "sarafu": "KES", "nunua": null, "uza": null }
+        { "sarafu": "USD", "nunua": 2769.8119, "uza": 2797.51 },
+        { "sarafu": "EUR", "nunua": 2936.0006, "uza": 2965.3606 },
+        { "sarafu": "GBP", "nunua": 3518.2151, "uza": 3553.3972 },
+        { "sarafu": "KES", "nunua": 21.2899	, "uza": 21.5028 }
       ]
     }
   ]
