@@ -5,7 +5,7 @@
     {
       "jina": "CRDB Bank",
       "chanzo": "Tovuti rasmi ya CRDB Bank",
-      "tarehe": true,
+      "tarehe": null,
       "imethibitishwa": false,
       "viwango": [
         { "sarafu": "USD", "nunua": 2770, "uza": 2850 },
@@ -17,7 +17,7 @@
     {
       "jina": "NMB Bank",
       "chanzo": "Tovuti rasmi ya NMB Bank",
-      "tarehe": true,
+      "tarehe": null,
       "imethibitishwa": false,
       "viwango": [
         { "sarafu": "USD", "nunua": 2755, "uza": 2835 },
@@ -29,7 +29,7 @@
     {
       "jina": "Equity Bank",
       "chanzo": "Tovuti rasmi ya Equity Bank",
-      "tarehe": true,
+      "tarehe": null,
       "imethibitishwa": false,
       "viwango": [
         { "sarafu": "USD", "nunua": null, "uza": null },
@@ -41,7 +41,7 @@
     {
       "jina": "Azania Bank",
       "chanzo": "Tovuti rasmi ya Azania Bank",
-      "tarehe": true,
+      "tarehe": null,
       "imethibitishwa": false,
       "viwango": [
         { "sarafu": "USD", "nunua": 2670.00, "uza": 2750.00 },
@@ -53,7 +53,7 @@
     {
       "jina": "TCB Bank",
       "chanzo": "Tovuti rasmi ya TCB Bank",
-      "tarehe": true,
+      "tarehe": null,
       "imethibitishwa": false,
       "viwango": [
         { "sarafu": "USD", "nunua": 2755.00, "uza": 2835.00 },
@@ -113,25 +113,13 @@
     {
       "jina": "Exim Bank",
       "chanzo": "Tovuti rasmi ya Exim Bank",
-      "tarehe": true,
+      "tarehe": null,
       "imethibitishwa": false,
       "viwango": [
         { "sarafu": "USD", "nunua": 2770.00, "uza": 2850.00 },
         { "sarafu": "EUR", "nunua": 2856.00, "uza": 3137.00 },
         { "sarafu": "GBP", "nunua": 3418.00, "uza": 3716.00 },
         { "sarafu": "KES", "nunua": 20.54, "uza": 25.74 }
-      ]
-    },
-    {
-      "jina": "Benki Kuu (BoT)",
-      "chanzo": "Tovuti rasmi ya Benki Kuu ya Tanzania (BoT). Hiki ni kiwango cha kati, si cha benki ya biashara.",
-      "tarehe": true,
-      "imethibitishwa": false,
-      "viwango": [
-        { "sarafu": "USD", "nunua": 2769.8119, "uza": 2797.51 },
-        { "sarafu": "EUR", "nunua": 2936.0006, "uza": 2965.3606 },
-        { "sarafu": "GBP", "nunua": 3518.2151, "uza": 3553.3972 },
-        { "sarafu": "KES", "nunua": 21.2899	, "uza": 21.5028 }
       ]
     }
   ]
