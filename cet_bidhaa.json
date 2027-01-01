@@ -25873,7 +25873,14 @@
    "kiwango_maandishi": "35%",
    "kitengo": "kg",
    "imethibitishwa": true,
-   "sensitive": false
+   "sensitive": false,
+   "idl": {
+    "asilimia": 5,
+    "msingi": null,
+    "chanzo": "Finance Act 2026, Sheria ya Imports Control Act (Cap. 276), kifungu 18A",
+    "imethibitishwa": true,
+    "maelezo": "Msingi wa kukokotoa haujathibitishwa. Bidhaa kutoka EAC zinazokidhi kanuni za asili hazitozwi."
+   }
   },
   {
    "hs": "4820.20.00",
@@ -25883,7 +25890,14 @@
    "kiwango_maandishi": "35%",
    "kitengo": "kg",
    "imethibitishwa": true,
-   "sensitive": false
+   "sensitive": false,
+   "idl": {
+    "asilimia": 5,
+    "msingi": null,
+    "chanzo": "Finance Act 2026, Sheria ya Imports Control Act (Cap. 276), kifungu 18A",
+    "imethibitishwa": true,
+    "maelezo": "Msingi wa kukokotoa haujathibitishwa. Bidhaa kutoka EAC zinazokidhi kanuni za asili hazitozwi."
+   }
   },
   {
    "hs": "4820.30.00",
@@ -30143,7 +30157,14 @@
    "kiwango_maandishi": "25%",
    "kitengo": "kg",
    "imethibitishwa": true,
-   "sensitive": false
+   "sensitive": false,
+   "idl": {
+    "asilimia": 10,
+    "msingi": null,
+    "chanzo": "Finance Act 2026, Sheria ya Imports Control Act (Cap. 276), kifungu 18A",
+    "imethibitishwa": true,
+    "maelezo": "Msingi wa kukokotoa haujathibitishwa. Bidhaa kutoka EAC zinazokidhi kanuni za asili hazitozwi."
+   }
   },
   {
    "hs": "5608.19.10",
@@ -38653,7 +38674,14 @@
    "kiwango_maandishi": "25%",
    "kitengo": "kg",
    "imethibitishwa": true,
-   "sensitive": false
+   "sensitive": false,
+   "idl": {
+    "asilimia": 10,
+    "msingi": null,
+    "chanzo": "Finance Act 2026, Sheria ya Imports Control Act (Cap. 276), kifungu 18A",
+    "imethibitishwa": true,
+    "maelezo": "Msingi wa kukokotoa haujathibitishwa. Bidhaa kutoka EAC zinazokidhi kanuni za asili hazitozwi."
+   }
   },
   {
    "hs": "7310.10.00",
@@ -40213,7 +40241,14 @@
    "kiwango_maandishi": "35%",
    "kitengo": "kg",
    "imethibitishwa": true,
-   "sensitive": false
+   "sensitive": false,
+   "idl": {
+    "asilimia": 5,
+    "msingi": null,
+    "chanzo": "Finance Act 2026, Sheria ya Imports Control Act (Cap. 276), kifungu 18A",
+    "imethibitishwa": true,
+    "maelezo": "Msingi wa kukokotoa haujathibitishwa. Bidhaa kutoka EAC zinazokidhi kanuni za asili hazitozwi."
+   }
   },
   {
    "hs": "7610.90.10",
@@ -52263,7 +52298,14 @@
    "kiwango_maandishi": "10%",
    "kitengo": "u",
    "imethibitishwa": true,
-   "sensitive": false
+   "sensitive": false,
+   "idl": {
+    "asilimia": 5,
+    "msingi": null,
+    "chanzo": "Finance Act 2026, Sheria ya Imports Control Act (Cap. 276), kifungu 18A",
+    "imethibitishwa": true,
+    "maelezo": "Msingi wa kukokotoa haujathibitishwa. Bidhaa kutoka EAC zinazokidhi kanuni za asili hazitozwi."
+   }
   },
   {
    "hs": "8716.39.10",
@@ -52283,7 +52325,14 @@
    "kiwango_maandishi": "10%",
    "kitengo": "u",
    "imethibitishwa": true,
-   "sensitive": false
+   "sensitive": false,
+   "idl": {
+    "asilimia": 5,
+    "msingi": null,
+    "chanzo": "Finance Act 2026, Sheria ya Imports Control Act (Cap. 276), kifungu 18A",
+    "imethibitishwa": true,
+    "maelezo": "Msingi wa kukokotoa haujathibitishwa. Bidhaa kutoka EAC zinazokidhi kanuni za asili hazitozwi."
+   }
   },
   {
    "hs": "8716.40.10",
@@ -52303,7 +52352,14 @@
    "kiwango_maandishi": "10%",
    "kitengo": "u",
    "imethibitishwa": true,
-   "sensitive": false
+   "sensitive": false,
+   "idl": {
+    "asilimia": 5,
+    "msingi": null,
+    "chanzo": "Finance Act 2026, Sheria ya Imports Control Act (Cap. 276), kifungu 18A",
+    "imethibitishwa": true,
+    "maelezo": "Msingi wa kukokotoa haujathibitishwa. Bidhaa kutoka EAC zinazokidhi kanuni za asili hazitozwi."
+   }
   },
   {
    "hs": "8716.80.00",
@@ -56965,5 +57021,7 @@
    "imethibitishwa": true,
    "sensitive": false
   }
- ]
+ ],
+ "imesasishwa_idl": "2027-01-01",
+ "chanzo_idl": "Finance Act 2026, Part VIII (Imports Control Act), kifungu 18A na Jedwali lake"
 }
