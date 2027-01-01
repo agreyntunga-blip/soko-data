@@ -1,6 +1,6 @@
 on:
   schedule:
-    - cron: "0 3 * * *"   # kila siku saa 3 asubuhi UTC
+    - cron: "0 6 * * *"   # kila siku saa 9 asubuhi saa za Tanzania (EAT, UTC+3) = saa 6 asubuhi UTC
   workflow_dispatch:       # kuiendesha kwa mkono
 
 permissions:
