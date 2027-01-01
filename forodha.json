@@ -1,6 +1,6 @@
 {
-  "imesasishwa": "2026-12-25",
-  "chanzo": "TRA: Taxes and Duties at a Glance 2025/2026; GN 158D (2026)",
+  "imesasishwa": "2027-01-01",
+  "chanzo": "TRA: Taxes and Duties at a Glance 2025/2026; GN 158D (2026); Finance Act 2026 (imekaguliwa)",
   "vat": {
     "bara": 18,
     "zanzibar": 15,
@@ -22,7 +22,7 @@
     "mikanda": [0, 10, 25, 35],
     "msingi": "CIF",
     "imethibitishwa": false,
-    "maelezo": "Msingi wa ushuru haujathibitishwa kwenye hati ya TRA. Thibitisha kabla ya kuchapisha."
+    "maelezo": "Ushuru wa CET sasa unatoka kwenye cet_bidhaa.json kwa kila HS code. Sehemu hii ni ya kumbukumbu tu."
   },
   "import_declaration_fee": {
     "asilimia": null,
